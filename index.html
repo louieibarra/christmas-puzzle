@@ -28,8 +28,8 @@
 <script>
   const recipient = new URLSearchParams(window.location.search);
   const signature = recipient.get("from") === "dad" 
-    ? "Dad" 
-    : "Tito Louie";
+    ? "Dad 🎅🏼" 
+    : "Tito Louie 🎅🏼";
 
   document.getElementById("greeting").textContent =
     "Merry Christmas! — " + signature;
