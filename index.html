@@ -4,33 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>North Pole Puzzle Division</title>
+<title>Maligayang Pasko · Feliz Navidad</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#10231d;color:#f8f3e5}*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at top,#305447,#10231d 65%)}main{max-width:470px;width:100%;padding:28px 22px;border:1px solid #b89c625e;border-radius:24px;background:#172f26;box-shadow:0 15px 50px #0005;text-align:center}.eyebrow{color:#e4c88b;font-size:.72rem;letter-spacing:.18em;font-weight:700}.symbol{font-size:3rem;margin-top:20px}h1{font-size:clamp(1.7rem,7vw,2.3rem);line-height:1.12;margin:12px 0}p{line-height:1.55;color:#e1e9df}button{font:inherit;font-weight:700;width:100%;min-height:52px;border-radius:12px;padding:12px;margin-top:10px;cursor:pointer;border:1px solid #91a99a;background:transparent;color:#f8f3e5}button.primary{background:#e4c88b;color:#172f26;border-color:#e4c88b}button:focus-visible{outline:3px solid white;outline-offset:3px}footer{margin-top:25px;color:#d6bd84;font-size:.82rem}img,video{display:block;max-width:100%;height:auto;border-radius:12px;margin:16px auto}#solution{text-align:left;padding:16px;background:#0f241c;border-radius:12px;overflow-wrap:anywhere}#solution h2{margin-top:0;font-size:1.15rem}a{color:#e4c88b} [hidden]{display:none!important}
 </style>
 </head>
 <body><main>
-<div class="eyebrow">NORTH POLE · PUZZLE DIVISION</div>
+<div class="eyebrow">MALIGAYANG PASKO · FELIZ NAVIDAD</div>
 <div id="symbol" class="symbol" aria-hidden="true">🎁</div>
 <h1 id="heading" tabindex="-1">Emergency Escape Hatch</h1>
 <p id="message">Congratulations on discovering the secret exit. Finding it and using it are two very different things.</p>
 <section id="solution" hidden>
 <h2>Classified solution</h2>
 <!-- REPLACE this paragraph with the actual maze instructions, and optionally add the diagram or video below. -->
-<p>Solution placeholder: Uncle Aaron needs to add the actual maze route here before giving away the box.</p>
+<p>Solution placeholder: Tito Louie needs to add the actual maze route here before giving away the box.</p>
 <!-- <img src="solution.jpg" alt="Maze diagram showing the correct route"> -->
 <!-- <video controls playsinline preload="none" src="solution.mp4"></video> -->
 </section>
 <button id="keep" class="primary">No. I can solve this.</button>
 <button id="quit">Yes, show me the solution.</button>
 <button id="restart" hidden>Start over</button>
-<footer>Merry Christmas! — Uncle Aaron</footer>
+<footer>Merry Christmas! — Tito Louie</footer>
 </main><script>
 const $=id=>document.getElementById(id);
 let stage=0;
 const screens=[
  ['🎁','Emergency Escape Hatch','Congratulations on discovering the secret exit. Finding it and using it are two very different things.','No. I can solve this.','Yes, show me the solution.'],
- ['🔒','Are you absolutely sure?','Your uncle spent hours making this puzzle. One more try might be all you need.','I have changed my mind.','Yes, I surrender.'],
+ ['🔒','Are you absolutely sure?','One more try might be all you need.','I have changed my mind.','Yes, I surrender.'],
  ['📝','Final surrender confirmation','By proceeding, you acknowledge that a plastic Christmas present has won this round.','Back to the challenge!','Reveal the solution.'],
  ['🔓','Access granted','The puzzle wins this round. Your secret is safe with us.','',''],
  ['🏆','Challenge accepted!','That is the spirit. Good luck! The emergency exit will still be here if you need it.','','']
