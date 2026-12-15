@@ -23,7 +23,17 @@
 <button id="keep" class="primary">No. I can solve this.</button>
 <button id="quit">Yes, show me the solution.</button>
 <button id="restart" hidden>Start over</button>
-<footer>Tito Louie 🎅🏼</footer>
+<footer id="greeting">Tito Louie 🎅🏼</footer>
+
+<script>
+  const recipient = new URLSearchParams(window.location.search);
+  const signature = recipient.get("from") === "dad" 
+    ? "Dad" 
+    : "Tito Louie";
+
+  document.getElementById("greeting").textContent =
+    "Merry Christmas! — " + signature;
+</script>
 </main><script>
 const $=id=>document.getElementById(id);
 let stage=0;
